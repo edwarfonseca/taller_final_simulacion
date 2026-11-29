@@ -601,7 +601,8 @@ def construir():
     runs(p, "Masa asignada: **M1** (la fuerza externa actúa sobre " + m("m_1") + ")", tam=12)
     centrado("Integrantes", 12, True)
     centrado("Edwar Esteban Fonseca Jiménez", 12, despues=2)
-    centrado("David Sebastián Quijano Obando", 12, despues=90)
+    centrado("David Sebastián Quijano Obando", 12, despues=2)
+    centrado("Marlon Andrés Delgado López", 12, despues=90)
     centrado("Tunja, 30 de noviembre de 2026", 12)
     doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
 
