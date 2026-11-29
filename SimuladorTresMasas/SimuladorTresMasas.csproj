@@ -65,6 +65,7 @@
     <Compile Include="Modelo\EstadisticaMasa.cs" />
     <Compile Include="Modelo\ResultadoSimulacion.cs" />
     <Compile Include="Modelo\Validador.cs" />
+    <Compile Include="Modelo\AnalisisModal.cs" />
     <Compile Include="Modelo\Simulador.cs" />
 
     <Compile Include="Properties\AssemblyInfo.cs" />

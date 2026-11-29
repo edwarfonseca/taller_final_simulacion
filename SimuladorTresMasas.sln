@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC1-301F-11D3-BF4B-00C04F79EFBC}") = "SimuladorTresMasas", "SimuladorTresMasas\SimuladorTresMasas.csproj", "{CE2FA32C-CF38-4B50-9FE9-98EE71E28C43}"
 EndProject
+Project("{FAE04EC1-301F-11D3-BF4B-00C04F79EFBC}") = "SimuladorTresMasas.Pruebas", "SimuladorTresMasas.Pruebas\SimuladorTresMasas.Pruebas.csproj", "{0C059977-9BB8-4A37-ACA0-D7E0C43C485E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{CE2FA32C-CF38-4B50-9FE9-98EE71E28C43}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CE2FA32C-CF38-4B50-9FE9-98EE71E28C43}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CE2FA32C-CF38-4B50-9FE9-98EE71E28C43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C059977-9BB8-4A37-ACA0-D7E0C43C485E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C059977-9BB8-4A37-ACA0-D7E0C43C485E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C059977-9BB8-4A37-ACA0-D7E0C43C485E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C059977-9BB8-4A37-ACA0-D7E0C43C485E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
