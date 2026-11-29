@@ -85,7 +85,9 @@ try {
 
     $doc.SaveAs2($SalidaDocx, 16)       # wdFormatDocumentDefault
     L "Guardado: $SalidaDocx"
-    $doc.ExportAsFixedFormat($SalidaPdf, 17, $false, 0)   # wdExportFormatPDF, calidad de impresión
+    # PDF, calidad de impresión, todo el documento, con propiedades (autor/título),
+    # marcadores desde los títulos y etiquetas de estructura (accesibilidad)
+    $doc.ExportAsFixedFormat($SalidaPdf, 17, $false, 0, 0, 1, 1, 0, $true, $true, 1, $true)
     L "PDF: $SalidaPdf"
     $doc.Close(0)
 }

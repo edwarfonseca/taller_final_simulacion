@@ -682,6 +682,14 @@ def construir():
         elif tipo == "brk":
             doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
 
+    cp = doc.core_properties
+    cp.author = "Edwar Esteban Fonseca Jiménez"
+    cp.last_modified_by = "Edwar Esteban Fonseca Jiménez"
+    cp.title = "Taller final — Sistema mecánico de tres masas (Parte 1)"
+    cp.subject = "Simulación de Computadores — UPTC"
+    cp.comments = ""
+    cp.keywords = ""
+
     salida = os.path.join(RAIZ, "borrador.docx")
     doc.save(salida)
     print("Borrador:", salida)
