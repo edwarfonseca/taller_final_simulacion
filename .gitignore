@@ -16,3 +16,8 @@ Desktop.ini
 
 ## Temporales de Office
 ~$*
+
+## Intermedios del informe
+Documento/borrador.docx
+Documento/*.log
+__pycache__/
