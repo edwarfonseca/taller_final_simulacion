@@ -168,22 +168,23 @@ namespace SimuladorTresMasas
 
         private void tmrAnimacion_Tick(object sender, EventArgs e)
         {
-            if (_res == null || _frameActual >= _res.T.Length)
+            if (_res == null || _res.T.Length == 0)
             {
                 DetenerAnimacion();
                 return;
             }
+
+            int ultimo = _res.T.Length - 1;
+            int paso = Math.Max(1, _salto);
+            long siguiente = (long)Math.Max(0, _frameActual) + paso;
+            _frameActual = (siguiente >= ultimo) ? ultimo : (int)siguiente;
 
             MostrarFrame(_frameActual);
 
-            if (_frameActual >= _res.T.Length - 1)
+            if (_frameActual >= ultimo)
             {
                 DetenerAnimacion();
-                return;
             }
-
-            int siguiente = _frameActual + _salto;
-            _frameActual = (siguiente >= _res.T.Length) ? (_res.T.Length - 1) : siguiente;
         }
 
         private void trkMuestra_Scroll(object sender, EventArgs e)
